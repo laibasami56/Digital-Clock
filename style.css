@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #2f0038, #000000 70%);
+    color: #fff;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 50px 70px;
+    border-radius: 25px;
+    background: rgba(20, 0, 30, 0.6);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(200, 100, 255, 0.3);
+    box-shadow: 0 0 30px rgba(96, 23, 145, 0.3);
+}
+
+#heading {
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #eedcff;
+    text-shadow:
+        0 0 10px #c77dff,
+        0 0 20px #9d4edd,
+        0 0 40px #7b2cbf;
+}
+
+.main img {
+    width: 150px;
+
+    filter: drop-shadow(0 0 10px #c77dff);
+}
+
+#time {
+    font-size: 60px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    color: #ffffff;
+    text-shadow: 0 0 10px #fff, 0 0 20px #7b2cbf;
+}
+
+.main:hover {
+    transform: scale(1.05);
+    transition: 0.4s ease;
+
+    box-shadow:
+        0 0 40px rgba(170, 0, 255, 0.6),
+        0 0 40px rgb(209, 157, 235),
+        0 0 100px rgba(228, 208, 241, 0.5);
+}
+
+@media (max-width: 768px) {
+    .main {
+        padding: 40px 40px;
+        gap: 20px;
+    }
+
+    #heading {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .main img {
+        width: 120px;
+    }
+
+    #time {
+        font-size: 45px;
+        letter-spacing: 3px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .main {
+        padding: 30px 20px;
+        gap: 15px;
+        width: 90%;
+    }
+
+    #heading {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .main img {
+        width: 90px;
+    }
+
+    #time {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+}
+
+
+@media (max-width: 320px) {
+    #heading {
+        font-size: 18px;
+    }
+
+    #time {
+        font-size: 26px;
+    }
+}
